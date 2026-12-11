@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title> OBMC LP </title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+    body {
+        font-family: 'Poppins', sans-serif;
+        background-image: url('classroom.png');
+        background-size: cover;
+        background-attachment: fixed;
+        color: #2b2b3c;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    .navbar {
+        background-color: #0b2a4a;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+
+    .navbar-brand {
+        color: white;
+        font-weight: 700;
+        font-size: 15px;
+    }
+
+    .navbar-brand img {
+        background-color: white;
+        height: 40px;
+        border-radius: 8px;
+        padding: 3px;
+    }
+
+    .nav-link {
+        color: white;
+        font-size: 14px;
+        border-radius: 50px;
+        padding: 6px 14px !important;
+    }
+
+    .nav-link:hover {
+        background-color: #ADD8E6;
+        color: #0b2a4a;
+    }
+
+    .title {
+        color: #0b2a4a;
+        font-weight: 700;
+        display: inline-block;
+        padding-bottom: 5px;
+        margin-bottom: 25px;
+    }
+
+    .pill {
+        background-color: #fff3c4;
+        display: inline-block;
+        color: #0b2a4a;
+        font-weight: 600;
+        border-radius: 50px;
+        padding: 4px 16px;
+        font-size: 14px;
+    }
+
+    .student-img {
+        background-color: #cfe5f8;
+        width: 100%;
+        height: 320px;
+        object-fit: cover;
+        border-radius: 30px;
+    }
+
+    .card {
+        border: none;
+        border-radius: 20px;
+        overflow: hidden;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .cards-container {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .card img {
+        background-color: #cfe5f8;
+        height: 170px;
+        object-fit: cover;
+    }
+
+    .campus {
+        background-color: #a9d3f5;
+        position: relative;
+        height: 200px;
+        border-radius: 20px;
+        overflow: hidden;
+    }
+
+    .campus img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .campus span {
+        text-align: center;
+        margin-top: 200px;
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        color: white;
+        font-weight: 600;
+        padding: 8px;
+    }
+
+    .btn-pink {
+        background-color: #0b2a4a;
+        color: white;
+        border-radius: 50px;
+        font-weight: 600;
+    }
+
+    .btn-pink:hover {
+        background-color: #0b2a4a;
+        color: white;
+    }
+
+    .white-box {
+        background-color: white;
+        border-radius: 25px;
+    }
+
+    footer {
+        background-color: #0b2a4a;
+        color: white;
+        font-size: 14px;
+    }
+
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand shadow">
+    <div class="container flex-wrap justify-content-center">
+        <a class="navbar-brand" href="#home">
+            <img src="obmc.png" alt="OBMC logo"> OBMC
+        </a>
+
+
+
+            <ul class="navbar-nav flex-wrap">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#programs">Programs</a></li>
+                <li class="nav-item"><a class="nav-link" href="#campuses">Campuses</a></li>
+                <li class="nav-item"><a class="nav-link" href="#courses">Courses Offer</a></li>
+                <li class="nav-item"><a class="nav-link" href="#enroll">Enroll Now</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About the Group</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <div class="container mt-5" id="home">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4">
+                <span class="pill">Pre-K to Grade 12</span>
+                <h1 class="display-4 fw-bold mt-3" style="color: #0b2a4a;">O.B. Montessori Center</h1>
+                <h3 style="color: #2E5984;">Educating Future Leaders</h3>
+                <p class="mt-3">At Operation Brotherhood Montessori Center, each child is nurtured in the holistic method of Dr. Maria Montessori.</p>
+                <p>We are a progressive co-educational school, offering a viable alternative to international schools. At OBMC, we blend tradition and innovation to prepare a child for life.</p>
+                <a href="#enroll" class="btn btn-pink px-4 py-2">Enroll Now</a>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <img src="students.png" class="student-img shadow" alt="Students at OBMC">
+            </div>
+        </div>
+
+        <div class="white-box shadow p-4 text-center mt-3">
+            <h2 class="fw-bold" style="color: #0b2a4a;">Our Mission</h2>
+            <p class="mb-0">Our mission is to transform our students into self-developing and productive individuals who can succeed, direct, and influence the future of an ever-changing world. Explore our programs and discover the vibrant community that makes OBMC a unique place for a child to grow and develop.</p>
+        </div>
+    </div>
+
+
+    <div class="container text-center mt-5" id="programs">
+        <h2 class="title">Programs</h2>
+
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <img src="casa.png" class="card-img-top" alt="Casa">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Casa</h5>
+                        <span class="pill">Ages 3-5</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <img src="primary.png" class="card-img-top" alt="Primary Grade School">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Primary Grade School</h5>
+                        <span class="pill">Ages 6-8</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <img src="intermediate.jpeg" class="card-img-top" alt="Intermediate Grade School">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Intermediate Grade School</h5>
+                        <span class="pill">Ages 9-11</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <img src="jhs.png" class="card-img-top" alt="Junior High School">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Junior High School</h5>
+                        <span class="pill">Ages 13-16</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100">
+                    <img src="shs.png" class="card-img-top" alt="Senior High School">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Senior High School</h5>
+                        <span class="pill">Ages 17-18</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container text-center mt-5" id="campuses">
+        <h2 class="title">Campuses</h2>
+        <p>Our campuses provide a welcoming place where students can learn and grow. Visit us and see what our school has to offer!</p>
+
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="campus shadow">
+                    <img src="oban.png" alt="Angeles">
+                    <span>Angeles</span>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="campus shadow">
+                    <img src="obfv.png" alt="Fairview">
+                    <span>Fairview</span>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="campus shadow">
+                    <img src="obgh.png" alt="Greenhills">
+                    <span>Greenhills</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-4 mb-4">
+                <div class="campus shadow">
+                    <img src="oblp.png" alt="Las Pinas">
+                    <span>Las Piñas</span>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="campus shadow">
+                    <img src="obsa.png" alt="Sta. Ana">
+                    <span>Sta. Ana</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container text-center mt-5" id="courses">
+        <h2 class="title">Courses Offer</h2>
+
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100 p-3">
+                    <h4 class="fw-bold">Casa</h4>
+                    <p class="text-muted">Ages 3-5</p>
+                    <p>Build independence through the Montessori materials</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100cp-3">
+                    <h4 class="fw-bold">Primary</h4>
+                    <p class="text-muted">Ages 6-8</p>
+                    <p>Build your reading, writing, and math skills </p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100 p-3">
+                    <h4 class="fw-bold">Intermediate</h4>
+                    <p class="text-muted">Ages 9-11</p>
+                    <p>Build deeper thinking through hands-on projects and collaborative group work.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100 p-3">
+                    <h4 class="fw-bold">Junior High</h4>
+                    <p class="text-muted">Ages 13-16</p>
+                    <p>Build independent study habits to get ready for senior high.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card shadow h-100 p-3">
+                    <h4 class="fw-bold">Senior High</h4>
+                    <p class="text-muted">Ages 17-18</p>
+                    <p>Prepare for college and career with focused academic work.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container mt-5" id="enroll">
+        <div class="text-center">
+            <h2 class="title">Enroll Now</h2>
+        </div>
+
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <form class="white-box shadow p-4">
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">First Name</label>
+                            <input type="text" class="form-control" placeholder="Juan" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Last Name</label>
+                            <input type="text" class="form-control" placeholder="Dela Cruz" required>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Date of Birth</label>
+                            <input type="date" class="form-control" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Level to Enroll</label>
+                            <select class="form-select" required>
+                                <option value="">Select level</option>
+                                <option>Casa</option>
+                                <option>Primary Grade School</option>
+                                <option>Intermediate Grade School</option>
+                                <option>Junior High School</option>
+                                <option>Senior High School</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Preferred Campus</label>
+                        <select class="form-select" required>
+                            <option value="">Select campus</option>
+                            <option>Angeles</option>
+                            <option>Fairview</option>
+                            <option>Greenhills</option>
+                            <option>Las Piñas</option>
+                            <option>Sta. Ana</option>
+                        </select>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Parent / Guardian</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn btn-pink w-100 py-2">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container mt-5" id="contact">
+        <div class="text-center">
+            <h2 class="title">Contact Us</h2>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="white-box shadow p-4 h-100">
+                    <h4 class="fw-bold">School Schedule</h4>
+
+                    <table class="table table-striped mt-3">
+                        <thead class="table-dark">
+                            <tr>
+                                <th>Day</th>
+                                <th>Time</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Monday - Friday</td>
+                                <td>7:30 AM - 5:00 PM</td>
+                            </tr>
+
+                            <tr>
+                                <td>Saturday</td>
+                                <td>8:00 AM - 12:00 PM</td>
+                            </tr>
+
+                            <tr>
+                                <td>Sunday</td>
+                                <td>Closed</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <p class="mb-1">Phone: +63 0967 367 6767</p>
+                    <p class="mb-0">Email: info@obmontessori.edu.ph</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 mb-4">
+                <form class="white-box shadow p-4 h-100">
+                    <h4 class="fw-bold">Send a Message</h4>
+
+                    <div class="mb-3 mt-3">
+                        <label class="form-label">Your Name</label>
+                        <input type="text" class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Message</label>
+                        <textarea class="form-control" rows="4" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-pink w-100">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="container text-center mt-5" id="about">
+        <h2 class="title">About the Group</h2>
+
+        <div class="row justify-content-center">
+    <div class="col-md-3 mb-4">
+        <div class="card shadow h-100 top-pink p-3 text-center">
+            <img src="aidric.png" class="rounded-circle mx-auto mb-3" style="width: 100px; height: 100px;" alt="Member 1">
+            <h5 class="fw-bold">Aidric Ang </h5>
+            <span class="pill mb-2 mx-auto">Home</span>
+            <p>Made the Home page, Enroll Now, and Contact Us.</p>
+        </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+        <div class="card shadow h-100 top-blue p-3 text-center">
+            <img src="mar.png" class="rounded-circle mx-auto mb-3" style="width: 100px; height: 100px;" alt="Member 2">
+            <h5 class="fw-bold">Marteena David</h5>
+            <span class="pill mb-2 mx-auto">Programs</span>
+            <p>Made the Programs and Campuses.</p>
+        </div>
+    </div>
+
+    <div class="col-md-3 mb-4">
+        <div class="card shadow h-100 top-green p-3 text-center">
+            <img src="cian.png" class="rounded-circle mx-auto mb-3" style="width: 100px; height: 100px;" alt="Member 3">
+            <h5 class="fw-bold">Cian Sze</h5>
+            <span class="pill mb-2 mx-auto">Courses</span>
+            <p>Made the Courses Offers and About the Group.</p>
+        </div>
+    </div>
+</div>
+
+            
+        </div>
+    </div>
+
+
+    <footer class="mt-5 py-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <h5 class="fw-bold">O.B. Montessori Center</h5>
+                    <p class="mb-0">Educating Future Leaders</p>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <h6>Campuses</h6>
+                    <p class="mb-0">Angeles City, Pampanga</p>
+                    <p class="mb-0">Fairview, Quezon City</p>
+                    <p class="mb-0">Greenhills, San Juan City</p>
+                    <p class="mb-0">BF Homes, Las Piñas City</p>
+                    <p class="mb-0">Sta. Ana, Manila City</p>
+                </div>
+
+                <div class="col-md-3 mb-3">
+                    <h6>Contact</h6>
+                    <p class="mb-0">+63 0967 367 6767</p>
+                    <p class="mb-0">info@obmontessori.edu.ph</p>
+                </div>
+            </div>
+
+            <hr>
+
+            <p class="text-center mb-0">&copy; 2026 ICT 9 Group Project OBMC Website Redesign</p>
+        </div>
+    </footer>
+
+</body>
+</html>
